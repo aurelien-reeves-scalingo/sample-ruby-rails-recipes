@@ -3,6 +3,7 @@
 Ruby Version 3.2.2
 
 This sample is running on: https://ruby-rails.is-easy-on-scalingo.com/
+or not
 
 ## Deploy via Git
 
